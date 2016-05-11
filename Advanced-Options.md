@@ -1,6 +1,6 @@
 #Excluded Properties
 
-In the section [[Basic Example]] we saw how to exclude a property in a model using the annotation @Unexportable. If there is a recurrent property in every exported model it is possible to redefine the method getExcludedProperties in that way:
+In the section [[Basic Example]] we saw how to exclude a property in a model using the annotation @Unexportable. If there is a recurrent property in every exported model it is possible to redefine the method getExcludedProperties of the Exporter class in that way:
 
     private TextExporter txtexporter = new TextExporter(){
         protected List<String> getExcludedProperties() {
@@ -10,3 +10,12 @@ In the section [[Basic Example]] we saw how to exclude a property in a model usi
 
 #Header Customization
 In the section [[Basic Example]] the header of the exported file was generate based on the property name. In particular every column ha the capitalized property name as header. E.g. the property "login" in the User class generates a column with header name Login. More in general the property name is capitalized adding a space on every word composing the name, e.g a property fullUserName will generate the header Full User Name. 
+
+To change this behavior can be redefined the method getText of the Exporter class:
+
+    private TextExporter txtexporter = new TextExporter(){
+        protected String getText(String key)  {
+            return ...;
+        };
+    };
+ 
