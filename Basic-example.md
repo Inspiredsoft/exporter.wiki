@@ -1,3 +1,4 @@
+# Basic Structure
 Suppose we have a class representing a user with some basic properties:
 
     package it.inspired.exporter.test;
@@ -102,3 +103,5 @@ Finally this is the output:
     Login;Name;Surname
     "jodoe";"John";"Doe"
     "jadoe";"Jane";"Doe"
+
+# Manage Header
