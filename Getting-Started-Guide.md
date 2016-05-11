@@ -1,6 +1,6 @@
 # First example
 
-Suppose we have a class representing a User:
+Suppose we have a class representing a user with some basic properties:
 
     package it.inspired.exporter.test;
 
@@ -10,7 +10,7 @@ Suppose we have a class representing a User:
     @ExpoElement
     public class User {
 
-	private String name;
+        private String name;
 	private String surname;
 	private String login;
 	private String password;
