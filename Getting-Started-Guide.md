@@ -2,10 +2,10 @@
 
 Suppose we have a class representing a User:
 
-package it.inspired.exporter.test;
+    package it.inspired.exporter.test;
 
-import it.inspired.exporter.annotation.ExpoElement;
-import it.inspired.exporter.annotation.Unexportable;
+    import it.inspired.exporter.annotation.ExpoElement;
+    import it.inspired.exporter.annotation.Unexportable;
 
     @ExpoElement
     public class User {
