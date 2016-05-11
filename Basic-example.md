@@ -96,3 +96,9 @@ The following Main class instantiate a TextExporter and export the data.
             }
         }
     }
+
+Finally this is the output:
+
+    Login;Name;Surname
+    "jodoe";"John";"Doe"
+    "jadoe";"Jane";"Doe"
