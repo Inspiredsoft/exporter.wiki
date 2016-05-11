@@ -52,3 +52,49 @@ Suppose we have a class representing a user with some basic properties:
     }
 
 As you can se the User class is annotated with @ExpoElement that tells the framework that the data contained can be exported accessing all the properties via reflection. The only property to exclude is the password that is marked @Unexportable.
+
+The following Main class instantiate a TextExporter and export the data.
+
+package it.inspired.exporter.test;
+
+import it.inspired.exporter.TextExporter;
+
+import java.beans.IntrospectionException;
+import java.io.IOException;
+import java.lang.reflect.InvocationTargetException;
+import java.util.ArrayList;
+import java.util.List;
+
+    public class Main {
+        public static void main(String[] args) {
+	
+            TextExporter txt = new TextExporter();
+		
+            /*
+            * Generate the test data
+            */
+            List<User> list = new ArrayList<User>();
+            list.add( new User( "John", "Doe", "jodoe", "john.doe.1" ) );
+            list.add( new User( "Jane", "Doe", "jadoe", "jane.doe.2" ) );
+		
+            try {
+                txt.init();
+                txt.export(list);
+                txt.finalyze();
+                txt.write( System.out );
+			
+            } catch (IllegalArgumentException e) {
+                e.printStackTrace();
+            } catch (IllegalAccessException e) {
+                e.printStackTrace();
+            } catch (InvocationTargetException e) {
+                e.printStackTrace();
+		} catch (IntrospectionException e) {
+			e.printStackTrace();
+		} catch (IOException e) {
+			e.printStackTrace();
+		}
+
+	}
+
+}
