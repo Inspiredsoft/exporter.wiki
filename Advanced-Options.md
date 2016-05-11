@@ -9,4 +9,4 @@ In the section [[Basic Example]] we saw how to exclude a property in a model usi
     };
 
 #Header Customization
-In the section [[Basic Example]] the header of the exported file was generate based on the property name. In particular every column ha the capitalized property name as header. E.g. the property > name generates the column > Name in the file.
+In the section [[Basic Example]] the header of the exported file was generate based on the property name. In particular every column ha the capitalized property name as header. E.g. the property "login" in the User class generates a column with header name Login. More in general the property name in capitalized adding a space on every word composing the name, e.g a property fullUserName will generate the header Full User Name. 
