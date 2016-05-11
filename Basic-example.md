@@ -1,3 +1,4 @@
+# Text Exporter
 Suppose we have a class representing a user with some basic properties:
 
     package it.inspired.exporter.test;
@@ -65,7 +66,7 @@ The following Main class instantiate a TextExporter and export the data.
     import java.util.ArrayList;
     import java.util.List;
 
-    public class Main {
+    public class TextMain {
         public static void main(String[] args) {
 	
             TextExporter txt = new TextExporter();
@@ -106,3 +107,43 @@ Finally this is the output:
 The header row can be removed using the option:
 
     txt.setEnabledHeader( false );
+
+#Excel Exporter
+In a very similar way the following main class export the data in a Microsoft Excel spreadsheet.
+
+    public class ExcelMain {
+
+        public static void main(String[] args) {
+		
+            ExcelExporter excel = new ExcelExporter();
+		
+                /*
+                 * Generate the test data
+                 */
+                List<User> list = new ArrayList<User>();
+                list.add( new User( "John", "Doe", "jodoe", "john.doe.1" ) );
+                list.add( new User( "Jane", "Doe", "jadoe", "jane.doe.2" ) );
+		
+                try {
+                    OutputStream output = new FileOutputStream("users.xls");
+			
+                    excel.init();
+                    excel.export( list );
+                    excel.finalyze();
+                    excel.write( output );
+			
+		    output.close();
+			
+                } catch (IllegalArgumentException e) {
+                    e.printStackTrace();
+                } catch (IllegalAccessException e) {
+                    e.printStackTrace();
+                } catch (InvocationTargetException e) {
+                    e.printStackTrace();
+                } catch (IntrospectionException e) {
+                    e.printStackTrace();
+                } catch (IOException e) {
+                    e.printStackTrace();
+                }
+            }
+        }
