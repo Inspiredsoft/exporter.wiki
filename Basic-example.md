@@ -131,8 +131,8 @@ In a very similar way the following main class export the data in a Microsoft Ex
                     excel.export( list );
                     excel.finalyze();
                     excel.write( output );
-			
-		    output.close();
+                    
+                    output.close();
 			
                 } catch (IllegalArgumentException e) {
                     e.printStackTrace();
