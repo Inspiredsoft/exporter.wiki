@@ -89,12 +89,10 @@ import java.util.List;
                 e.printStackTrace();
             } catch (InvocationTargetException e) {
                 e.printStackTrace();
-		} catch (IntrospectionException e) {
-			e.printStackTrace();
-		} catch (IOException e) {
-			e.printStackTrace();
-		}
-
-	}
-
-}
+            } catch (IntrospectionException e) {
+                e.printStackTrace();
+            } catch (IOException e) {
+                e.printStackTrace();
+            }
+        }
+    }
