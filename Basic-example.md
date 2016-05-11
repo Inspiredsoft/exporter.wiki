@@ -1,5 +1,3 @@
-# First example
-
 Suppose we have a class representing a user with some basic properties:
 
     package it.inspired.exporter.test;
