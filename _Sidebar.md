@@ -1,3 +1,3 @@
 [[Maven Dependency]]
 
-[[Getting Started Guide]]
+[[Basic Example]]
