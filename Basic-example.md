@@ -1,4 +1,3 @@
-# Basic Structure
 Suppose we have a class representing a user with some basic properties:
 
     package it.inspired.exporter.test;
@@ -104,4 +103,6 @@ Finally this is the output:
     "jodoe";"John";"Doe"
     "jadoe";"Jane";"Doe"
 
-# Manage Header
+The header row can be removed using the option:
+
+    txt.setEnabledHeader( false );
