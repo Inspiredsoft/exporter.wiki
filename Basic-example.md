@@ -55,15 +55,15 @@ As you can se the User class is annotated with @ExpoElement that tells the frame
 
 The following Main class instantiate a TextExporter and export the data.
 
-package it.inspired.exporter.test;
+    package it.inspired.exporter.test;
 
-import it.inspired.exporter.TextExporter;
+    import it.inspired.exporter.TextExporter;
 
-import java.beans.IntrospectionException;
-import java.io.IOException;
-import java.lang.reflect.InvocationTargetException;
-import java.util.ArrayList;
-import java.util.List;
+    import java.beans.IntrospectionException;
+    import java.io.IOException;
+    import java.lang.reflect.InvocationTargetException;
+    import java.util.ArrayList;
+    import java.util.List;
 
     public class Main {
         public static void main(String[] args) {
