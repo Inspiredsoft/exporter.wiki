@@ -7,8 +7,8 @@ package it.inspired.exporter.test;
 import it.inspired.exporter.annotation.ExpoElement;
 import it.inspired.exporter.annotation.Unexportable;
 
-@ExpoElement
-public class User {
+    @ExpoElement
+    public class User {
 
 	private String name;
 	private String surname;
@@ -51,5 +51,5 @@ public class User {
 	public void setPassword(String password) {
 		this.password = password;
 	}	
-}
+    }
 
