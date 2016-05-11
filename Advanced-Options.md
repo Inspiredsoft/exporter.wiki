@@ -19,3 +19,6 @@ To change this behavior can be redefined the method getText of the Exporter clas
         };
     };
  
+where the parameter key is define annotating the get method of the property with the annotation @ExpoProperty:
+
+    @ExpoProperty( labelKey="label.user.name" )
