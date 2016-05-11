@@ -1,7 +1,4 @@
-
-
 Maven Dependncy
-
 
     <dependency>
       <groupId>it.inspiredsoft</groupId>
