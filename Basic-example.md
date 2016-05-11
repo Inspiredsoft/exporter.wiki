@@ -51,4 +51,4 @@ Suppose we have a class representing a user with some basic properties:
         }	
     }
 
-As you can se the User class is annotated with @ExpoElement that tells the framework that the data contained can be exported accessing all the properties via reflection.
+As you can se the User class is annotated with @ExpoElement that tells the framework that the data contained can be exported accessing all the properties via reflection. The only property to exclude is the password that is marked @Unexportable.
