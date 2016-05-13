@@ -151,4 +151,4 @@ In a very similar way the following main class export the data in a Microsoft Ex
 
 L'excel generato è il seguente:
 
-![excel](https://goo.gl/photos/2w9uJeGMkdNVTeFN6)
+[[https://goo.gl/photos/2w9uJeGMkdNVTeFN6]]
