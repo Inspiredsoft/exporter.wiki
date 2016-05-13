@@ -150,4 +150,5 @@ In a very similar way the following main class export the data in a Microsoft Ex
     }
 
 L'excel generato è il seguente:
+
 ![Excel](https://photos.google.com/photo/AF1QipO_WeVAZ1AQAd0Klv__gGCvaw5Gb2Q3tyi4hwT5?hl=it)
