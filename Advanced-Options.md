@@ -22,3 +22,8 @@ To change this behavior can be redefined the method getText of the Exporter clas
 where the parameter key is define annotating the get method of the property with the annotation @ExpoProperty:
 
     @ExpoProperty( labelKey="label.user.name" )
+
+#Column Order
+To change the order in witch the properties are exported just set the property position in the @ExpoProperty annotation, where 1 is the first position.
+
+    @ExpoProperty( position = 1 )
