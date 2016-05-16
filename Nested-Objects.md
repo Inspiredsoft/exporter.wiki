@@ -31,9 +31,11 @@ Where the first column is the iban, then the book title and finally the complete
 If we are not interested in exporting the entire set of properties of the User class we can annotate the getter of the author property in that way:
 
     @ExpoProperty(value="name")
+    public User getAuthor() {...}
 
 to have just the name or:
 
     @ExpoProperties( property = {@ExpoProperty(value="name"), @ExpoProperty(value="surname")} )
+    public User getAuthor() {...}
 
-to have name and surname.
+to have name and surname. Note that the annotation in the getter method overwrite what defined in the User class.
