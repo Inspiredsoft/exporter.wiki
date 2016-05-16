@@ -3,3 +3,5 @@
 [[Basic Example]]
 
 [[Advanced Options]]
+
+[[Nested Objects]]
