@@ -6,7 +6,12 @@ The most important feature of the framework is the way nested objects are manage
         private String title;
         private String iban;
 
-        /*
-             getter and setter omissis
-        */
+        public Book(User author, String title, String iban) {
+            super();
+            this.author = author;
+            this.title = title;
+            this.iban = iban;
+        }
+
+        /* getter and setter omissis */
     }
