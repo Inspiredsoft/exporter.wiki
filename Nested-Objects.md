@@ -15,3 +15,16 @@ The most important feature of the framework is the way nested objects are manage
 
         /* getter and setter omissis */
     }
+
+Trying to export the following list with a TextEporter:
+
+    List<Book> list = new ArrayList<Book>();
+    list.add( new Book( new User( "John", "Doe", "jodoe", "john.doe.1" ), "Title One", "12345" ) );
+    list.add( new Book( new User( "Jane", "Doe", "jadoe", "jane.doe.2" ), "Title Two", "54321" ) );
+
+The result is:
+
+    "12345";"Title One";"jodoe";"John";"Doe"
+    "54321";"Title Two";"jadoe";"Jane";"Doe"
+
+Where the first column is the iban, then the book title and finally the complete user properties.
