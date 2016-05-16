@@ -28,3 +28,12 @@ The result is:
     "54321";"Title Two";"jadoe";"Jane";"Doe"
 
 Where the first column is the iban, then the book title and finally the complete user properties.
+If we are not interested in exporting the entire set of properties of the User class we can annotate the getter of the author property in that way:
+
+    @ExpoProperty(value="name")
+
+to have just the name or:
+
+    @ExpoProperties( property = {@ExpoProperty(value="name"), @ExpoProperty(value="surname")} )
+
+to have name and surname.
