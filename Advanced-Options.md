@@ -27,3 +27,6 @@ where the parameter key is define annotating the get method of the property with
 To change the order in witch the properties are exported just set the property position in the @ExpoProperty annotation, where 1 is the first position.
 
     @ExpoProperty( position = 1 )
+
+#Data Transformation
+Suppose we have a situation where a property is used to store an information from a set of finite values. E.g. a char to represent the gender: male or female, an integer to represent a type of car: economy, luxury, sport, family, and so on. In such situation we are not interested in exporting the row data, the character or the number, but its transformation 
