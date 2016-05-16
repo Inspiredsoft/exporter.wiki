@@ -29,4 +29,9 @@ To change the order in witch the properties are exported just set the property p
     @ExpoProperty( position = 1 )
 
 #Data Transformation
-Suppose we have a situation where a property is used to store an information from a set of finite values. E.g. a char to represent the gender: male or female, an integer to represent a type of car: economy, luxury, sport, family, and so on. In such situation we are not interested in exporting the row data, the character or the number, but its transformation 
+Suppose we have a situation where a property is used to store an information from a set of finite values. E.g. a char to represent the gender: male or female, an integer to represent a type of car: economy, luxury, sport, family, and so on. In such situation we are not interested in exporting the row data, the character or the number, but its transformation. This can be done using the property prefixKey:
+
+    @ExpoProperty( prefixKey = "gender." )
+    public Char getGender(){...}
+
+where in the the two label gender.M and gender.F should be returned from the method getText described in the section Header Customization.
