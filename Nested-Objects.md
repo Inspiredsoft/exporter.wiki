@@ -66,6 +66,7 @@ Annotating the class _User_ with _@ExpoElement_ we have three options for the pr
 2. _@ExpoElement( value = ExportType.SUPERCLASS )_ where only the properties defined in the superclass _Person_ are taken into account for the export process. The output in that way is:
 
     "John";"Doe"
+
     "Jane";"Doe"
 
 3. _@ExpoElement( value = ExportType.IGNORE )_ where the entire set of properties from class and superclass are completely ignored. The output is empty.
