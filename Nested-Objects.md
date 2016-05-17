@@ -40,7 +40,7 @@ to have just the name or:
 
 to have name and surname only. 
 
-**Note that the annotation in the getter method overwrite what defined in the User class. Therefore if, for example, the User class is marked as @Unexportable, when nested in another object the annotation is ignored, and the user data is exported as part of the including object.**
+**Note that the annotation in the getter method overwrite what defined in the User class. Therefore if, for example, the User class is declared unexportable, when nested in another object the annotation is ignored, and the user data is exported as part of the including object.**
 
 #Inheritance
 To explain how to manage inheritance suppose we have a class _Person_:
