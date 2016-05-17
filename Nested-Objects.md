@@ -61,4 +61,11 @@ and the class User that extends the class Person adding the properties _login_ a
 
 Annotating the class _User_ with _@ExpoElement_ we have three options for the property _value_:
 
-1. _@ExpoElement( value = ExportType.CLASS )_ which is the default value and telling the framework that all the properties from class and superclass can be exported;
+1. _@ExpoElement( value = ExportType.CLASS )_ which is the default value and telling the framework that all the properties from class and superclass can be exported. The output is exactly the same shown in the [[Basic Example]];
+
+2. _@ExpoElement( value = ExportType.SUPERCLASS )_ where only the properties defined in the superclass _Person_ are taken into account for the export process. The output in that way is:
+
+    "John";"Doe"
+    "Jane";"Doe"
+
+3. _@ExpoElement( value = ExportType.IGNORE )_ where the entire set of properties from class and superclass are completely ignored. The output is empty.
