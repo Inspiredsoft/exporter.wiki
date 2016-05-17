@@ -11,5 +11,5 @@ then just add the following dependency.
     <dependency>
       <groupId>it.inspiredsoft</groupId>
       <artifactId>model-exporter</artifactId>
-      <version>1.0.0</version>
+      <version>1.0.1</version>
     </dependency>
