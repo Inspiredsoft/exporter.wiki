@@ -1,4 +1,11 @@
-The project is release in the Nexsus Repository so no special configuration is needed, just add the following dependency in your pom file. 
+The project is release in the Nexsus Repository so first af all that repository should be included in the repository section of your pom file:
+
+    <repository>
+        <id>JBOSS_NEXUS</id>
+        <url>http://repository.jboss.org/nexus/content/groups/public</url>
+    </repository>
+
+then just add the following dependency. 
 
 
     <dependency>
