@@ -1,1 +1,1 @@
-Inspired s.r.l. www.inspiredsoft.it
+Inspired s.r.l. www.inspiredsoft.it www.javaboss.it
